@@ -1,0 +1,10 @@
+name = "calcat-rt"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+# Set the secret once with:  npx wrangler secret put SF511_API_KEY
+# For local dev, put SF511_API_KEY=... in server/.dev.vars (git-ignored).
+
+[vars]
+# 511's default limit (60 req/hr) needs >= 120. Lower it once 511 raises your limit.
+CACHE_SECONDS = "120"
